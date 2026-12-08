@@ -222,3 +222,19 @@ target and a 50% uniform mix, compared with uniform at both a small (1M steps) a
   student costs about 5x the MLP even on the GPU. Three local workers sharing one GPU would have taken about 10 h, so
   the runs were split across Google Colab instances. When splitting across machines, rebuild data from seeds and check a
   fingerprint, instead of shipping pickles, and keep device and paths out of the config hash.
+
+## Final submission (2026-12-08)
+- **Model size:** SB3 `.zip` models carry the Adam optimizer state, about two thirds of the file. Saving only the policy
+  (`model.policy.save`) cut each demo model from 4.7 / 12.6 MB to 1.5 / 4.2 MB, and `ActorCriticPolicy.load` reloads it.
+- **Verify the demo against the saved runs:** the demo evaluator reuses the Gumbel-max sampling with the same seeds, so
+  it reproduced every saved per-maze result exactly. That check would have caught any change in the observation encoding.
+- **Page-limit checks without PDF tools:** no LaTeX, pandoc or poppler on this machine. The report is HTML printed by
+  headless Chrome; page counts come from counting `/Type /Page` objects, and section positions from printing
+  truncated copies of the HTML.
+- **Failed:** a Python heredoc that wrote `
+` into source code turned it into real newlines and broke string
+  literals; and the Write tool turned a `—` escape into the character itself, which then tripped the em-dash
+  check. Use `chr(0x2014)` in code that checks for it.
+- **Push:** the first `git push` waited on the Git Credential Manager sign-in window; run it early so a sign-in prompt
+  does not block the end of the work.
+

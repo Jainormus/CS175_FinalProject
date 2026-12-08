@@ -16,5 +16,6 @@ Run control: env var `CL_STAGE` = tests | pilot | teacher | smoke | full.
 | 8 | Experiment 2 (wider bins, fixed training set, sparse reward), code in exp2/ | done, see exp2/results/RESULTS.md (teachers lose again; faster early only) |
 | 9 | Overall conclusion and future directions | recorded in lessons/00_lessons.md |
 | 10 | Experiment 3 (CNN / CNN+LSTM student, held-out frontier teacher, 1M and 8M), code in exp3/ | ready for Google Colab (6 shards), local run cancelled |
+| 11 | Final submission: FinalReport.pdf, project.zip, individual contribution (exp3 reported as design only) | done, see progress/07_submission.md |
 
 See the numbered files in this folder for details per step.
