@@ -1,0 +1,2 @@
+config hash 5c48c4cc | 15 bins | checkpoint block 123 | banks: {'train': 600, 'val': 300, 'test': 450, 'gen': 180, 'probe': 300, 'tprobe': 300}
+no finished runs

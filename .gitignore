@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# full run directories (per-run pickles and trained models) stay on disk; the demo models live in submission/project/models
+results/runs/
+exp2/results/runs/
+exp3/results/runs/
+temp

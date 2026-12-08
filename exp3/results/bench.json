@@ -1,0 +1,8 @@
+{
+ "mlp/cpu": 3.76,
+ "cnn/cpu": 32.44,
+ "lstm/cpu": 66.2,
+ "mlp/cuda": 2.96,
+ "cnn/cuda": 3.66,
+ "lstm/cuda": 10.93
+}
