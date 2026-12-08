@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Individual Contribution</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Individual Contribution</h1>
+<p class="byline">Justin Le &middot; ID 58636917 &middot; CS 175 Final Project: Adaptive Curriculum for Reinforcement Learning Agents</p>
+</header>
+<p>I completed this project on my own, with no project partner, so every part of it is my work. Nothing was split
+or worked on jointly.</p>
+<ul>
+<li><b>Design.</b> I chose the research question, the maze domain and the five curricula, wrote the experiment
+specification, and set the evaluation plan: held-out test mazes, unseen maze sizes, 3 paired seeds and equal PPO step
+budgets.</li>
+<li><b>Implementation.</b> I built the maze generator, the Gymnasium environment, the maze banks, the batched
+evaluator and its tests, the uniform, fixed, replay, bandit-teacher and TSCL curricula, and the training and analysis
+code for all three experiments, including the run sharding for Google Colab in experiment 3.</li>
+<li><b>Experiments.</b> I ran the pilots and diagnosed why argmax actions failed, which led to the visit-count
+plane, the wall-bump penalty and sampled success as the primary metric. I ran the 15 runs of experiment 1, diagnosed
+the teacher's noisy progress signal and collapse, screened four teacher variants, and ran experiment 2 (18 runs).</li>
+<li><b>Write-up.</b> I wrote the presentation, this report, the demo notebook and the progress and lessons notes.</li>
+</ul>
+<p>Experiment 3 (CNN and CNN + LSTM students with a held-out frontier teacher) is implemented and tested, but its
+training runs did not finish before the deadline, so the report describes its design only.</p>
+</body>
+</html>
