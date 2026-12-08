@@ -2,8 +2,9 @@
 
 Can an adaptive teacher that picks maze difficulty from student feedback train a PPO student that beats uniform,
 fixed-schedule and replay curricula on new mazes? Run `project.ipynb` from this folder (about 10 to 20 s on a CPU).
-Requirements: Python 3.12, numpy, pandas, matplotlib, torch, gymnasium 1.x, stable-baselines3 2.x (sb3-contrib only
-for `src/exp3`).
+Tested with Python 3.12, torch 2.11, stable-baselines3 2.9.2, gymnasium 1.4.0, numpy, pandas and matplotlib
+(sb3-contrib 2.9.2 only for `src/exp3`). The models are SB3 policy files, so use the same stable-baselines3 version
+if loading fails. `project.html` shows every output if your environment differs.
 
 ## Top level
 - `README.md`: this file, a one-line description of every file in `project/`.
